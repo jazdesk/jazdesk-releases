@@ -83,7 +83,7 @@ Everything is stored on your computer, encrypted. No account to create, and no s
 ## Take a tour
 
 <div align="center">
-<a href="assets/release-1.0.0.png"><img src="assets/release-1.0.0.png" alt="JazDesk 1.0 at a glance" width="560" /></a>
+<a href="assets/jazdesk-overview.png"><img src="assets/jazdesk-overview.png" alt="JazDesk at a glance" width="560" /></a>
 <br /><sub>JazDesk at a glance. Click for the full-size image.</sub>
 </div>
 
@@ -99,12 +99,16 @@ Everything is stored on your computer, encrypted. No account to create, and no s
 <td><img src="assets/workspaces.png" alt="Workspaces" /><br /><b>Workspaces</b><br />Separate work, clients and personal life. Idle ones sleep.</td>
 </tr>
 <tr>
+<td><img src="assets/browse-stripe.png" alt="Websites" /><br /><b>Websites in tabs</b><br />Open any site next to your apps.</td>
+<td><img src="assets/history.png" alt="History" /><br /><b>History and bookmarks</b><br />Find any page again, import from other browsers.</td>
+</tr>
+<tr>
 <td><img src="assets/command-palette.png" alt="Search" /><br /><b>Search everything</b><br />Press Ctrl+K to jump to any app, tab or setting.</td>
 <td><img src="assets/notes.png" alt="Notes" /><br /><b>Notes and links</b><br />Quick notes and saved pages beside your apps.</td>
 </tr>
 <tr>
-<td><img src="assets/app-lock.png" alt="App lock" /><br /><b>Private and locked</b><br />Encrypted on your PC, with a password or Windows Hello.</td>
-<td><img src="assets/dark-group.png" alt="Dark mode" /><br /><b>Light or dark</b><br />Switch themes in one click.</td>
+<td><img src="assets/sign-in.png" alt="Sign in" /><br /><b>Private and locked</b><br />Encrypted on your PC, with a password or Windows Hello.</td>
+<td><img src="assets/dark-notes.png" alt="Dark mode" /><br /><b>Light or dark</b><br />Switch themes in one click.</td>
 </tr>
 </table>
 
