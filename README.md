@@ -1,57 +1,177 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="JazDesk" width="120" />
+
 # JazDesk
 
-**All your work. One place.**
+### All your work. One place.
 
-Your apps, accounts, passwords, files and tools in one private, encrypted desktop workspace for Windows.
+Open every app and every account side by side in one calm desktop window, and switch between them in a click.
 
-[**Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest) · [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases) · [Changelog](CHANGELOG.md)
+[**⬇ Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases) &nbsp;·&nbsp; [Changelog](CHANGELOG.md)
 
-[![Latest release](https://img.shields.io/github/v/release/ssanaullahrais/jazdesk-releases?label=latest&color=7c3aed)](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ssanaullahrais/jazdesk-releases/total?color=7c3aed)](https://github.com/ssanaullahrais/jazdesk-releases/releases)
-![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
+[![Latest release](https://img.shields.io/github/v/release/ssanaullahrais/jazdesk-releases?label=latest&color=7c3aed&style=flat-square)](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ssanaullahrais/jazdesk-releases/total?color=7c3aed&style=flat-square)](https://github.com/ssanaullahrais/jazdesk-releases/releases)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square)
+![Updates](https://img.shields.io/badge/updates-automatic-22c55e?style=flat-square)
+
+<br />
+
+<img src="assets/group.png" alt="JazDesk with a group of apps" width="900" />
 
 </div>
 
----
+<br />
 
-## Install
+## What is JazDesk?
 
-1. Open the [latest release](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest).
-2. Download `JazDesk_<version>_x64-setup.exe` (or the `.msi`) and run it. No administrator rights are needed.
-3. Open JazDesk from the Start menu and create your login.
+JazDesk is a desktop workspace for people who work in many apps and many accounts at once: two Gmails, three Slack workspaces, a client's Notion, your own ChatGPT, a shared Instagram. Instead of a pile of browser windows and sign-out/sign-in loops, you get **one window** where every app is ready, every account stays signed in, and each one lives in its own private space so they never mix.
 
-> **Windows SmartScreen** may say the publisher is unknown, because the installer is not yet signed with a paid code-signing certificate. Choose **More info > Run anyway**. Every update is signed with JazDesk's own key and checked before it installs.
+It is built for freelancers, agencies, founders, support and social-media teams, developers and anyone who juggles more than one login.
 
-**Requirements:** Windows 10 or 11 (64-bit).
+## Why people use it
 
-## What you get
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **Every app in one window.** Gmail, Slack, Notion, ChatGPT, Claude and hundreds more open as their own apps, signed in, with as many accounts as you need, each in its own private space.
-- **Groups and workspaces.** Put the apps you use together in a group; keep work, clients and personal life in separate workspaces. A workspace you are not in goes to sleep and uses nothing.
-- **A real browser built in.** Tabs, split view, bookmarks, history, downloads, ad and tracker blocking, per-site permissions.
-- **An encrypted vault.** Passwords, notes, API keys and `.env` files, protected by your login and Windows Hello (PIN, fingerprint or face).
-- **Files and tools.** SFTP / FTP manager, SSH launcher, uptime and domain monitoring, and 24 developer tools.
-- **Private by design.** Everything is stored on your computer, encrypted. There is no account to create and no server that holds your data.
+### 🗂 Many accounts, one window
+Sign in to the same app as many times as you need. Work, personal, clients: each account is separate and one click away. No more logging out to switch.
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 Groups for the way you work
+Put apps you use together in a group, like "Clients", "Marketing" or "AI tools", and open the whole set from the sidebar.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🏢 Workspaces for every part of life
+Keep Work, a client and Personal apart, each with its own apps and tabs. The workspace you are not in goes to sleep and uses nothing.
+
+</td>
+<td valign="top">
+
+### ⚡ Fast, light and calm
+Switching apps takes a blink. Background apps are loaded one at a time while you are idle, so JazDesk stays smooth even with dozens of apps.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🌐 A full browser built in
+Tabs, split view, bookmarks, history, downloads, ad and tracker blocking, and per-site permissions, next to your apps.
+
+</td>
+<td valign="top">
+
+### 🔒 Private by design
+Everything is stored on your computer, encrypted. No account to create, and no server that holds your data.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="assets/add-apps.png" alt="Adding apps to a group" width="820" />
+</div>
+
+## Get started in two minutes
+
+### 1. Install
+
+1. [Download JazDesk](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) and run the installer. No administrator rights are needed.
+2. Open **JazDesk** from the Start menu.
+3. Choose your name and a password, and (if you like) turn on Windows Hello. That is your private login for JazDesk.
+
+> **Windows SmartScreen** may say the publisher is unknown because the installer is not yet signed with a paid code-signing certificate. Choose **More info → Run anyway**. Every update is signed with JazDesk's own key and checked before it installs, and each release lists a checksum you can verify ([how](SECURITY.md)).
+
+### 2. Connect your first app
+
+1. Open the **App Store** (the grid icon on the left). It lists hundreds of apps, from Gmail and Slack to ChatGPT, Notion and Instagram.
+2. Press **+** on an app, then **Connect**. The app opens in its own tab, on its real sign-in page.
+3. Sign in the way you normally do. JazDesk never sees your password; you type it on the app's own page.
+
+### 3. Add another account of the same app
+
+Open the app's **⋯** menu in the sidebar and choose **Add account**. Each account gets its own private space, so you can be signed in to as many as you want at once and switch with one click.
+
+### 4. Organise with groups
+
+1. Press **+** in the left bar and choose **New group**. Give it a name and a colour.
+2. The **Add apps** window opens. Tap the apps you want. They are saved as you tap.
+3. Open the group from the left bar to see all its apps and jump between them.
+
+You can drag apps to put them in your own order, and hide or remove any app from **Added apps**.
+
+### 5. Separate your work with workspaces
+
+Use the workspace switcher (your name, top of the sidebar) to add a workspace such as *Clients* or *Personal*. Each workspace has its own apps and tabs. When you leave one, its apps go to sleep and use no computer resources; they wake when you come back. If you want an app to keep running in the background (for chat or mail), open its **⋯** menu and turn on **Keep running when its workspace sleeps**.
+
+### 6. Make it yours
+
+**Settings** lets you choose light or dark mode, the lock screen style, what happens when you switch workspace, and more. **Settings → App lock** locks JazDesk with your login and Windows Hello.
+
+<div align="center">
+<img src="assets/app-store.png" alt="The App Store" width="820" />
+</div>
+
+## Everything else in the box
+
+- **Hundreds of apps** in the App Store, from AI assistants and chat to design, finance, marketing and developer tools, and you can add any website as an app.
+- **Search everything** with Ctrl+K.
+- **Private notes, links and checklists** next to your apps.
+- **File transfer** with a full SFTP / FTP manager, and an SSH launcher.
+- **Monitoring** for websites, servers and domain expiry, with notifications.
+- **24 small developer tools** (JSON, JWT, regex, hashes, QR codes and more).
+- **Light and dark** themes.
+
+<div align="center">
+<img src="assets/dark.png" alt="JazDesk in dark mode" width="820" />
+</div>
 
 ## Updates
 
-JazDesk updates itself. It checks for a new version when it starts and every few hours, then downloads and installs it with a small notice at the bottom right. You can turn this off, or check by hand, in **Settings > App updates**.
+JazDesk updates itself. It checks when it starts and every few hours, then downloads and installs the new version with a small notice at the bottom right. Turn this off, or check by hand, in **Settings → App updates**. This repository is the update feed: every release includes `latest.json`.
 
-This repository is the update feed: the latest version is described in `latest.json`, which every release includes.
+## Frequently asked questions
 
-## About this repository
+**Is it free?** Yes, you can download and use it at no cost.
 
-It only holds releases: the installers, their signatures (`.sig`) and `latest.json`. The source code is private.
+**Does JazDesk see my passwords or messages?** No. You sign in on each app's own page, and what you do there goes straight to that app, as in any browser. JazDesk has no server and no account system of its own. See [Privacy](PRIVACY.md).
 
-| File in a release | What it is |
+**Where is my data?** On your computer, encrypted, protected by your JazDesk login. Nothing is uploaded.
+
+**What happens if I forget my JazDesk password?** It cannot be reset or recovered, because your data is encrypted with it. Keep it somewhere safe.
+
+**Will it run on Mac or Linux?** Not yet. JazDesk is for Windows 10 and 11 (64-bit) today.
+
+**How do I uninstall it?** Windows Settings → Apps → Installed apps → JazDesk.
+
+**I found a bug or have an idea.** Please [open an issue](https://github.com/ssanaullahrais/jazdesk-releases/issues/new/choose).
+
+## Downloads
+
+| File | What it is |
 |---|---|
-| `JazDesk_<version>_x64-setup.exe` | The installer (recommended) |
-| `JazDesk_<version>_x64_en-US.msi` | The same, as a Windows Installer package |
-| `*.sig` | The signature JazDesk checks before it installs an update |
-| `latest.json` | The update feed |
+| [`JazDesk-Setup.exe`](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) | The installer, always the newest version (recommended) |
+| `JazDesk_<version>_x64-setup.exe` | The same installer for one specific version |
+| `JazDesk_<version>_x64_en-US.msi` | A Windows Installer package, for IT-managed computers |
+| `SHA256SUMS.txt` | Checksums to verify a download |
+| `*.sig`, `latest.json` | What JazDesk uses to check and install updates |
 
-## Help and policies
+This repository only holds releases. The source code is private.
 
-[Support](SUPPORT.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [License](LICENSE)
+<br />
+
+<div align="center">
+
+[Support](SUPPORT.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [License](LICENSE) · [Changelog](CHANGELOG.md)
+
+© 2026 JazDesk
+
+</div>
