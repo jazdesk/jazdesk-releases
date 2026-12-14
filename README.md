@@ -17,7 +17,7 @@ Open every app and every account side by side in one calm desktop window, and sw
 
 <br />
 
-<img src="assets/group.png" alt="JazDesk with a group of apps" width="900" />
+<img src="assets/home.png" alt="JazDesk on Windows" width="900" />
 
 </div>
 
@@ -80,6 +80,34 @@ Everything is stored on your computer, encrypted. No account to create, and no s
 <img src="assets/add-apps.png" alt="Adding apps to a group" width="820" />
 </div>
 
+## Take a tour
+
+<div align="center">
+<a href="assets/release-1.0.0.png"><img src="assets/release-1.0.0.png" alt="JazDesk 1.0 at a glance" width="560" /></a>
+<br /><sub>JazDesk at a glance. Click for the full-size image.</sub>
+</div>
+
+<br />
+
+<table>
+<tr>
+<td width="50%"><img src="assets/group.png" alt="Groups" /><br /><b>Groups</b><br />Keep related apps together and open them from the sidebar.</td>
+<td width="50%"><img src="assets/app-store.png" alt="App Store" /><br /><b>App Store</b><br />Hundreds of apps, each ready to sign in.</td>
+</tr>
+<tr>
+<td><img src="assets/connect-app.png" alt="Connect an app" /><br /><b>Connect in a click</b><br />Sign in on the app's own page, as many accounts as you like.</td>
+<td><img src="assets/workspaces.png" alt="Workspaces" /><br /><b>Workspaces</b><br />Separate work, clients and personal life. Idle ones sleep.</td>
+</tr>
+<tr>
+<td><img src="assets/command-palette.png" alt="Search" /><br /><b>Search everything</b><br />Press Ctrl+K to jump to any app, tab or setting.</td>
+<td><img src="assets/notes.png" alt="Notes" /><br /><b>Notes and links</b><br />Quick notes and saved pages beside your apps.</td>
+</tr>
+<tr>
+<td><img src="assets/app-lock.png" alt="App lock" /><br /><b>Private and locked</b><br />Encrypted on your PC, with a password or Windows Hello.</td>
+<td><img src="assets/dark-group.png" alt="Dark mode" /><br /><b>Light or dark</b><br />Switch themes in one click.</td>
+</tr>
+</table>
+
 ## Get started in two minutes
 
 ### 1. Install
@@ -116,22 +144,16 @@ Use the workspace switcher (your name, top of the sidebar) to add a workspace su
 
 **Settings** lets you choose light or dark mode, the lock screen style, what happens when you switch workspace, and more. **Settings → App lock** locks JazDesk with your login and Windows Hello.
 
-<div align="center">
-<img src="assets/app-store.png" alt="The App Store" width="820" />
-</div>
-
 ## Everything else in the box
 
 - **Hundreds of apps** in the App Store, from AI assistants and chat to design, finance, marketing and developer tools, and you can add any website as an app.
 - **Search everything** with Ctrl+K.
 - **Private notes, links and checklists** next to your apps.
-- **File transfer** with a full SFTP / FTP manager, and an SSH launcher.
-- **Monitoring** for websites, servers and domain expiry, with notifications.
-- **24 small developer tools** (JSON, JWT, regex, hashes, QR codes and more).
+- **Extras for builders**: file transfer (SFTP / FTP), an SSH launcher, website monitoring and small developer tools.
 - **Light and dark** themes.
 
 <div align="center">
-<img src="assets/dark.png" alt="JazDesk in dark mode" width="820" />
+<img src="assets/dark-home.png" alt="JazDesk in dark mode" width="820" />
 </div>
 
 ## Updates
