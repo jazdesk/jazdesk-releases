@@ -1,184 +1,164 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="JazDesk" width="120" />
+<img src="assets/logo.png" alt="JazDesk" width="112" />
 
 # JazDesk
 
 ### All your work. One place.
 
-Open every app and every account side by side in one calm desktop window, and switch between them in a click.
+The multi-account workspace for Windows. Every account, app and website in one calm window.
 
-[**⬇ Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases) &nbsp;·&nbsp; [Changelog](CHANGELOG.md)
+[**Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases) &nbsp;·&nbsp; [Changelog](CHANGELOG.md)
 
 [![Latest release](https://img.shields.io/github/v/release/ssanaullahrais/jazdesk-releases?label=latest&color=7c3aed&style=flat-square)](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/ssanaullahrais/jazdesk-releases/total?color=7c3aed&style=flat-square)](https://github.com/ssanaullahrais/jazdesk-releases/releases)
-![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square)
 ![Updates](https://img.shields.io/badge/updates-automatic-22c55e?style=flat-square)
 
 <br />
 
-<img src="assets/home.png" alt="JazDesk on Windows" width="900" />
+<img src="assets/store/light/12-home.png" alt="JazDesk on Windows" width="900" />
 
 </div>
 
 <br />
 
-## What is JazDesk?
+## Why JazDesk
 
-JazDesk is a desktop workspace for people who work in many apps and many accounts at once: two Gmails, three Slack workspaces, a client's Notion, your own ChatGPT, a shared Instagram. Instead of a pile of browser windows and sign-out/sign-in loops, you get **one window** where every app is ready, every account stays signed in, and each one lives in its own private space so they never mix.
+| | |
+|---|---|
+| **Many accounts** | Sign in to the same app as many times as you like. No more logging out to switch. |
+| **Groups and workspaces** | Gather apps by job. Keep work, clients and personal life apart. Idle workspaces sleep. |
+| **Private by design** | Encrypted on your PC, locked with a password or Windows Hello. Nothing is uploaded. |
 
-It is built for freelancers, agencies, founders, support and social-media teams, developers and anyone who juggles more than one login.
-
-## Why people use it
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🗂 Many accounts, one window
-Sign in to the same app as many times as you need. Work, personal, clients: each account is separate and one click away. No more logging out to switch.
-
-</td>
-<td width="50%" valign="top">
-
-### 🧩 Groups for the way you work
-Put apps you use together in a group, like "Clients", "Marketing" or "AI tools", and open the whole set from the sidebar.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🏢 Workspaces for every part of life
-Keep Work, a client and Personal apart, each with its own apps and tabs. The workspace you are not in goes to sleep and uses nothing.
-
-</td>
-<td valign="top">
-
-### ⚡ Fast, light and calm
-Switching apps takes a blink. Background apps are loaded one at a time while you are idle, so JazDesk stays smooth even with dozens of apps.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🌐 A full browser built in
-Tabs, split view, bookmarks, history, downloads, ad and tracker blocking, and per-site permissions, next to your apps.
-
-</td>
-<td valign="top">
-
-### 🔒 Private by design
-Everything is stored on your computer, encrypted. No account to create, and no server that holds your data.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<img src="assets/add-apps.png" alt="Adding apps to a group" width="820" />
-</div>
-
-## Take a tour
-
-<div align="center">
-<a href="assets/jazdesk-overview.png"><img src="assets/jazdesk-overview.png" alt="JazDesk at a glance" width="560" /></a>
-<br /><sub>JazDesk at a glance. Click for the full-size image. &nbsp;·&nbsp; <a href="assets/jazdesk-getting-started.png">Getting started guide</a> &nbsp;·&nbsp; <a href="assets/store">Store images</a></sub>
-</div>
-
-<br />
+## Get started
 
 <table>
 <tr>
-<td width="50%"><img src="assets/group.png" alt="Groups" /><br /><b>Groups</b><br />Keep related apps together and open them from the sidebar.</td>
-<td width="50%"><img src="assets/app-store.png" alt="App Store" /><br /><b>App Store</b><br />Hundreds of apps, each ready to sign in.</td>
+<td width="50%" valign="top"><img src="assets/store/light/01-onb-welcome.png" alt="Welcome" /><br /><b>Welcome</b></td>
+<td width="50%" valign="top"><img src="assets/store/light/02-onb-account.png" alt="Create your account" /><br /><b>Create your account</b><br />A name and a password.</td>
 </tr>
 <tr>
-<td><img src="assets/connect-app.png" alt="Connect an app" /><br /><b>Connect in a click</b><br />Sign in on the app's own page, as many accounts as you like.</td>
-<td><img src="assets/workspaces.png" alt="Workspaces" /><br /><b>Workspaces</b><br />Separate work, clients and personal life. Idle ones sleep.</td>
+<td width="50%" valign="top"><img src="assets/store/light/04-onb-browsers.png" alt="Bring your browsers" /><br /><b>Bring your browsers</b><br />Chrome, Firefox, Edge, Opera and Brave.</td>
+<td width="50%" valign="top"><img src="assets/store/light/08-onb-finish.png" alt="You are all set" /><br /><b>You are all set</b><br />Your imports are listed.</td>
 </tr>
 <tr>
-<td><img src="assets/browse-stripe.png" alt="Websites" /><br /><b>Websites in tabs</b><br />Open any site next to your apps.</td>
-<td><img src="assets/history.png" alt="History" /><br /><b>History and bookmarks</b><br />Find any page again, import from other browsers.</td>
-</tr>
-<tr>
-<td><img src="assets/command-palette.png" alt="Search" /><br /><b>Search everything</b><br />Press Ctrl+K to jump to any app, tab or setting.</td>
-<td><img src="assets/notes.png" alt="Notes" /><br /><b>Notes and links</b><br />Quick notes and saved pages beside your apps.</td>
-</tr>
-<tr>
-<td><img src="assets/sign-in.png" alt="Sign in" /><br /><b>Private and locked</b><br />Encrypted on your PC, with a password or Windows Hello.</td>
-<td><img src="assets/dark-notes.png" alt="Dark mode" /><br /><b>Light or dark</b><br />Switch themes in one click.</td>
+<td width="50%" valign="top"><img src="assets/store/light/03-onb-account-net.png" alt="Pick a lock screen style" /><br /><b>Pick a lock screen style</b><br />Orbit or Network.</td>
+<td width="50%" valign="top"><img src="assets/store/light/10-sign-in.png" alt="Sign in" /><br /><b>Sign in</b><br />Password or Windows Hello.</td>
 </tr>
 </table>
 
-## Get started in two minutes
+## Add and connect apps
 
-### 1. Install
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/14-app-store.png" alt="The App Store" /><br /><b>The App Store</b><br />Search, tap +, done.</td>
+<td width="50%" valign="top"><img src="assets/store/light/16-add-apps.png" alt="Add many at once" /><br /><b>Add many at once</b><br />Tap the apps you want.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/15-connect.png" alt="Connect an app" /><br /><b>Connect an app</b><br />Sign in on its own page.</td>
+<td width="50%" valign="top"><img src="assets/store/light/57-con-whatsapp.png" alt="Any app" /><br /><b>Any app</b><br />WhatsApp, GitHub, Stripe and hundreds more.</td>
+</tr>
+</table>
 
-1. [Download JazDesk](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) and run the installer. No administrator rights are needed.
-2. Open **JazDesk** from the Start menu.
-3. Choose your name and a password, and (if you like) turn on Windows Hello. That is your private login for JazDesk.
+## Groups, and accounts side by side
 
-> **Windows SmartScreen** may say the publisher is unknown because the installer is not yet signed with a paid code-signing certificate. Choose **More info → Run anyway**. Every update is signed with JazDesk's own key and checked before it installs, and each release lists a checksum you can verify ([how](SECURITY.md)).
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/17-new-group-2.png" alt="Create a group" /><br /><b>Create a group</b><br />Name it, then add apps.</td>
+<td width="50%" valign="top"><img src="assets/store/light/34-grp-clients.png" alt="Open a group" /><br /><b>Open a group</b><br />Every app and account in one place.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/41-app-gmail.png" alt="Many accounts" /><br /><b>Many accounts</b><br />Three Gmail accounts, three tabs.</td>
+<td width="50%" valign="top"><img src="assets/store/light/49-app-whatsapp.png" alt="One account" /><br /><b>One account</b><br />Stay signed in between sessions.</td>
+</tr>
+</table>
 
-### 2. Connect your first app
+## Workspaces
 
-1. Open the **App Store** (the grid icon on the left). It lists hundreds of apps, from Gmail and Slack to ChatGPT, Notion and Instagram.
-2. Press **+** on an app, then **Connect**. The app opens in its own tab, on its real sign-in page.
-3. Sign in the way you normally do. JazDesk never sees your password; you type it on the app's own page.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/13-profile-menu.png" alt="Switch from your profile" /><br /><b>Switch from your profile</b><br />Work, clients, personal.</td>
+<td width="50%" valign="top"><img src="assets/store/light/19-workspaces.png" alt="Add as many as you need" /><br /><b>Add as many as you need</b><br />Each keeps its own apps and tabs.</td>
+</tr>
+</table>
 
-### 3. Add another account of the same app
+## A real browser, built in
 
-Open the app's **⋯** menu in the sidebar and choose **Add account**. Each account gets its own private space, so you can be signed in to as many as you want at once and switch with one click.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/65-browse-stripe.png" alt="Websites in tabs" /><br /><b>Websites in tabs</b><br />Open any site beside your apps.</td>
+<td width="50%" valign="top"><img src="assets/store/light/23-history.png" alt="History" /><br /><b>History</b><br />By day or by group.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/24-bookmarks.png" alt="Bookmarks" /><br /><b>Bookmarks</b><br />Imported from other browsers.</td>
+<td width="50%" valign="top"><img src="assets/store/light/25-favorites.png" alt="Favorites" /><br /><b>Favorites</b><br />Star a page once.</td>
+</tr>
+</table>
 
-### 4. Organise with groups
+## Your essentials
 
-1. Press **+** in the left bar and choose **New group**. Give it a name and a colour.
-2. The **Add apps** window opens. Tap the apps you want. They are saved as you tap.
-3. Open the group from the left bar to see all its apps and jump between them.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/21-notes.png" alt="Notes" /><br /><b>Notes</b><br />Saved as you type.</td>
+<td width="50%" valign="top"><img src="assets/store/light/22-links.png" alt="Links" /><br /><b>Links</b><br />The pages you use every day.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/20-palette.png" alt="Search everything" /><br /><b>Search everything</b><br />Press Ctrl+K.</td>
+<td width="50%" valign="top"><img src="assets/store/light/28-settings-preferences.png" alt="Preferences" /><br /><b>Preferences</b><br />Tabs, search, startup and more.</td>
+</tr>
+</table>
 
-You can drag apps to put them in your own order, and hide or remove any app from **Added apps**.
+## Private and locked
 
-### 5. Separate your work with workspaces
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/light/29-settings-app-lock.png" alt="App lock and Windows Hello" /><br /><b>App lock and Windows Hello</b><br />Lock on startup, when Windows locks, or when away.</td>
+<td width="50%" valign="top"><img src="assets/store/light/11-sign-in-net.png" alt="Network lock screen" /><br /><b>Network lock screen</b><br />Your apps linked to the sign-in card.</td>
+</tr>
+</table>
 
-Use the workspace switcher (your name, top of the sidebar) to add a workspace such as *Clients* or *Personal*. Each workspace has its own apps and tabs. When you leave one, its apps go to sleep and use no computer resources; they wake when you come back. If you want an app to keep running in the background (for chat or mail), open its **⋯** menu and turn on **Keep running when its workspace sleeps**.
+## Light and dark
 
-### 6. Make it yours
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/dark/12-home.png" alt="Dark home" /><br /><b>Dark home</b></td>
+<td width="50%" valign="top"><img src="assets/store/dark/14-app-store.png" alt="Dark App Store" /><br /><b>Dark App Store</b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/store/dark/21-notes.png" alt="Dark notes" /><br /><b>Dark notes</b></td>
+<td width="50%" valign="top"><img src="assets/store/dark/29-settings-app-lock.png" alt="Dark app lock" /><br /><b>Dark app lock</b></td>
+</tr>
+</table>
 
-**Settings** lets you choose light or dark mode, the lock screen style, what happens when you switch workspace, and more. **Settings → App lock** locks JazDesk with your login and Windows Hello.
+## Install in two minutes
 
-## Everything else in the box
+1. [Download JazDesk](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) and run it. No administrator rights are needed.
+2. Open **JazDesk** from the Start menu. Choose a name and a password (Windows Hello is optional).
+3. Open the **App Store**, press **+** on an app, then **Connect** and sign in on the app's own page.
+4. Press **+** in the left bar and choose **New group** to organise your apps. Add **workspaces** from your profile on the Home page.
 
-- **Hundreds of apps** in the App Store, from AI assistants and chat to design, finance, marketing and developer tools, and you can add any website as an app.
-- **Search everything** with Ctrl+K.
-- **Private notes, links and checklists** next to your apps.
-- **Extras for builders**: file transfer (SFTP / FTP), an SSH launcher, website monitoring and small developer tools.
-- **Light and dark** themes.
-
-<div align="center">
-<img src="assets/dark-home.png" alt="JazDesk in dark mode" width="820" />
-</div>
+> **Windows SmartScreen** may say the publisher is unknown because the installer is not yet signed with a paid code-signing certificate. Choose **More info, then Run anyway**. Every update is signed with JazDesk's own key and checked before it installs, and each release lists a checksum you can verify ([how](SECURITY.md)).
 
 ## Updates
 
-JazDesk updates itself. It checks when it starts and every few hours, then downloads and installs the new version with a small notice at the bottom right. Turn this off, or check by hand, in **Settings → App updates**. This repository is the update feed: every release includes `latest.json`.
+JazDesk updates itself. It checks when it starts and every few hours, then installs the new version with a small notice at the bottom right. Turn this off, or check by hand, in **Settings → App updates**.
 
 ## Frequently asked questions
 
 **Is it free?** Yes, you can download and use it at no cost.
 
-**Does JazDesk see my passwords or messages?** No. You sign in on each app's own page, and what you do there goes straight to that app, as in any browser. JazDesk has no server and no account system of its own. See [Privacy](PRIVACY.md).
+**Does JazDesk see my passwords or messages?** No. You sign in on each app's own page, and what you do there goes straight to that app. JazDesk has no server and no account system of its own. See [Privacy](PRIVACY.md).
 
 **Where is my data?** On your computer, encrypted, protected by your JazDesk login. Nothing is uploaded.
 
-**What happens if I forget my JazDesk password?** It cannot be reset or recovered, because your data is encrypted with it. Keep it somewhere safe.
+**What if I forget my JazDesk password?** It cannot be reset or recovered, because your data is encrypted with it. Keep it somewhere safe.
 
-**Will it run on Mac or Linux?** Not yet. JazDesk is for Windows 10 and 11 (64-bit) today.
+**Mac or Linux?** Not yet. JazDesk is for Windows 10 and 11 (64-bit) today.
 
 **How do I uninstall it?** Windows Settings → Apps → Installed apps → JazDesk.
 
-**I found a bug or have an idea.** Please [open an issue](https://github.com/ssanaullahrais/jazdesk-releases/issues/new/choose).
+**Found a bug or have an idea?** Please [open an issue](https://github.com/ssanaullahrais/jazdesk-releases/issues/new/choose).
 
 ## Downloads
 
