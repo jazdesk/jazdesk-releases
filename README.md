@@ -84,7 +84,7 @@ Everything is stored on your computer, encrypted. No account to create, and no s
 
 <div align="center">
 <a href="assets/jazdesk-overview.png"><img src="assets/jazdesk-overview.png" alt="JazDesk at a glance" width="560" /></a>
-<br /><sub>JazDesk at a glance. Click for the full-size image.</sub>
+<br /><sub>JazDesk at a glance. Click for the full-size image. &nbsp;·&nbsp; <a href="assets/jazdesk-getting-started.png">Getting started guide</a> &nbsp;·&nbsp; <a href="assets/store">Store images</a></sub>
 </div>
 
 <br />
