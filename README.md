@@ -6,7 +6,11 @@
 
 Your apps, accounts, passwords, files and tools in one private, encrypted desktop workspace for Windows.
 
-[**Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest) · [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases)
+[**Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest) · [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases) · [Changelog](CHANGELOG.md)
+
+[![Latest release](https://img.shields.io/github/v/release/ssanaullahrais/jazdesk-releases?label=latest&color=7c3aed)](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ssanaullahrais/jazdesk-releases/total?color=7c3aed)](https://github.com/ssanaullahrais/jazdesk-releases/releases)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 
 </div>
 
@@ -47,3 +51,7 @@ It only holds releases: the installers, their signatures (`.sig`) and `latest.js
 | `JazDesk_<version>_x64_en-US.msi` | The same, as a Windows Installer package |
 | `*.sig` | The signature JazDesk checks before it installs an update |
 | `latest.json` | The update feed |
+
+## Help and policies
+
+[Support](SUPPORT.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [License](LICENSE)
