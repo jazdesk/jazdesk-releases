@@ -1,7 +1,7 @@
 # JazDesk social media kit
 
-Link to use everywhere: https://github.com/ssanaullahrais/jazdesk-releases
-Direct download: https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe
+Link to use everywhere: https://github.com/jazdesk/jazdesk-releases
+Direct download: https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe
 
 Suggested handle: `@jazdesk` (or `@getjazdesk` if taken). Keep the same name and picture on every site.
 
@@ -56,13 +56,13 @@ Tip: Instagram and Threads crop profile pictures to a circle, so the mark is kep
 >
 > Everything is stored encrypted on your computer, and it updates itself. Free for Windows 10 and 11.
 >
-> Download: https://github.com/ssanaullahrais/jazdesk-releases
+> Download: https://github.com/jazdesk/jazdesk-releases
 >
 > #productivity #windows #saas #freelance #remotework
 
 **Facebook** (carousel or landscape `01-launch`)
 
-> Meet JazDesk: all your work, one place. One Windows window for every account, app and website you use. Free for Windows 10 and 11. Download: https://github.com/ssanaullahrais/jazdesk-releases
+> Meet JazDesk: all your work, one place. One Windows window for every account, app and website you use. Free for Windows 10 and 11. Download: https://github.com/jazdesk/jazdesk-releases
 
 **Stories**: `01-intro` first, `02-connect` second, `03-download` last (add a link sticker).
 

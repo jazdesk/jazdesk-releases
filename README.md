@@ -8,10 +8,10 @@
 
 The multi-account workspace for Windows. Every account, app and website in one calm window.
 
-[**Download for Windows**](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/ssanaullahrais/jazdesk-releases/releases) &nbsp;·&nbsp; [Changelog](CHANGELOG.md)
+[**Download for Windows**](https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/jazdesk/jazdesk-releases/releases) &nbsp;·&nbsp; [Changelog](CHANGELOG.md)
 
-[![Latest release](https://img.shields.io/github/v/release/ssanaullahrais/jazdesk-releases?label=latest&color=7c3aed&style=flat-square)](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/ssanaullahrais/jazdesk-releases/total?color=7c3aed&style=flat-square)](https://github.com/ssanaullahrais/jazdesk-releases/releases)
+[![Latest release](https://img.shields.io/github/v/release/jazdesk/jazdesk-releases?label=latest&color=7c3aed&style=flat-square)](https://github.com/jazdesk/jazdesk-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/jazdesk/jazdesk-releases/total?color=7c3aed&style=flat-square)](https://github.com/jazdesk/jazdesk-releases/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=flat-square)
 ![Updates](https://img.shields.io/badge/updates-automatic-22c55e?style=flat-square)
 
@@ -133,7 +133,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 
 ## Install in two minutes
 
-1. [Download JazDesk](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) and run it. No administrator rights are needed.
+1. [Download JazDesk](https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) and run it. No administrator rights are needed.
 2. Open **JazDesk** from the Start menu. Choose a name and a password (Windows Hello is optional).
 3. Open the **App Store**, press **+** on an app, then **Connect** and sign in on the app's own page.
 4. Press **+** in the left bar and choose **New group** to organise your apps. Add **workspaces** from your profile on the Home page.
@@ -158,13 +158,13 @@ JazDesk updates itself. It checks when it starts and every few hours, then insta
 
 **How do I uninstall it?** Windows Settings → Apps → Installed apps → JazDesk.
 
-**Found a bug or have an idea?** Please [open an issue](https://github.com/ssanaullahrais/jazdesk-releases/issues/new/choose).
+**Found a bug or have an idea?** Please [open an issue](https://github.com/jazdesk/jazdesk-releases/issues/new/choose).
 
 ## Downloads
 
 | File | What it is |
 |---|---|
-| [`JazDesk-Setup.exe`](https://github.com/ssanaullahrais/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) | The installer, always the newest version (recommended) |
+| [`JazDesk-Setup.exe`](https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) | The installer, always the newest version (recommended) |
 | `JazDesk_<version>_x64-setup.exe` | The same installer for one specific version |
 | `JazDesk_<version>_x64_en-US.msi` | A Windows Installer package, for IT-managed computers |
 | `SHA256SUMS.txt` | Checksums to verify a download |

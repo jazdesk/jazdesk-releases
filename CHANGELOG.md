@@ -1,6 +1,6 @@
 # Changelog
 
-Every released version, newest first. The installers are on the [releases page](https://github.com/ssanaullahrais/jazdesk-releases/releases).
+Every released version, newest first. The installers are on the [releases page](https://github.com/jazdesk/jazdesk-releases/releases).
 
 ## 1.0.0
 
