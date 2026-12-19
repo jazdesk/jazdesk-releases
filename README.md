@@ -65,7 +65,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/17-new-group-2.png" alt="Create a group" /><br /><b>Create a group</b><br />Name it, then add apps.</td>
+<td width="50%" valign="top"><img src="assets/store/light/17-flow-new-group.png" alt="Create a group" /><br /><b>Create a group</b><br />Name it, then add apps.</td>
 <td width="50%" valign="top"><img src="assets/store/light/37-grp-clients.png" alt="Open a group" /><br /><b>Open a group</b><br />Every app and account in one place.</td>
 </tr>
 <tr>
