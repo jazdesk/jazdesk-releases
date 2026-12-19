@@ -57,7 +57,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="assets/store/light/15-connect.png" alt="Connect an app" /><br /><b>Connect an app</b><br />Sign in on its own page.</td>
-<td width="50%" valign="top"><img src="assets/store/light/55-con-whatsapp.png" alt="Any app" /><br /><b>Any app</b><br />WhatsApp, GitHub, Stripe and hundreds more.</td>
+<td width="50%" valign="top"><img src="assets/store/light/60-con-whatsapp.png" alt="Any app" /><br /><b>Any app</b><br />WhatsApp, GitHub, Stripe and hundreds more.</td>
 </tr>
 </table>
 
@@ -66,11 +66,11 @@ The multi-account workspace for Windows. Every account, app and website in one c
 <table>
 <tr>
 <td width="50%" valign="top"><img src="assets/store/light/17-new-group-2.png" alt="Create a group" /><br /><b>Create a group</b><br />Name it, then add apps.</td>
-<td width="50%" valign="top"><img src="assets/store/light/32-grp-clients.png" alt="Open a group" /><br /><b>Open a group</b><br />Every app and account in one place.</td>
+<td width="50%" valign="top"><img src="assets/store/light/37-grp-clients.png" alt="Open a group" /><br /><b>Open a group</b><br />Every app and account in one place.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/39-app-gmail.png" alt="Many accounts" /><br /><b>Many accounts</b><br />Three Gmail accounts, three tabs.</td>
-<td width="50%" valign="top"><img src="assets/store/light/47-app-whatsapp.png" alt="One account" /><br /><b>One account</b><br />Stay signed in between sessions.</td>
+<td width="50%" valign="top"><img src="assets/store/light/44-app-gmail.png" alt="Many accounts" /><br /><b>Many accounts</b><br />Three Gmail accounts, three tabs.</td>
+<td width="50%" valign="top"><img src="assets/store/light/52-app-whatsapp.png" alt="One account" /><br /><b>One account</b><br />Stay signed in between sessions.</td>
 </tr>
 </table>
 
@@ -79,7 +79,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 <table>
 <tr>
 <td width="50%" valign="top"><img src="assets/store/light/13-profile-menu.png" alt="Switch from your profile" /><br /><b>Switch from your profile</b><br />Work, clients, personal.</td>
-<td width="50%" valign="top"><img src="assets/store/light/19-workspaces.png" alt="Add as many as you need" /><br /><b>Add as many as you need</b><br />Each keeps its own apps and tabs.</td>
+<td width="50%" valign="top"><img src="assets/store/light/22-workspaces.png" alt="Add as many as you need" /><br /><b>Add as many as you need</b><br />Each keeps its own apps and tabs.</td>
 </tr>
 </table>
 
@@ -87,12 +87,12 @@ The multi-account workspace for Windows. Every account, app and website in one c
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/62-browse-stripe.png" alt="Websites in tabs" /><br /><b>Websites in tabs</b><br />Open any site beside your apps.</td>
-<td width="50%" valign="top"><img src="assets/store/light/23-history.png" alt="History" /><br /><b>History</b><br />By day or by group.</td>
+<td width="50%" valign="top"><img src="assets/store/light/68-browse-stripe.png" alt="Websites in tabs" /><br /><b>Websites in tabs</b><br />Open any site beside your apps.</td>
+<td width="50%" valign="top"><img src="assets/store/light/26-history.png" alt="History" /><br /><b>History</b><br />By day or by group.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/24-bookmarks.png" alt="Bookmarks" /><br /><b>Bookmarks</b><br />Imported from other browsers.</td>
-<td width="50%" valign="top"><img src="assets/store/light/25-favorites.png" alt="Favorites" /><br /><b>Favorites</b><br />Star a page once.</td>
+<td width="50%" valign="top"><img src="assets/store/light/27-bookmarks.png" alt="Bookmarks" /><br /><b>Bookmarks</b><br />Imported from other browsers.</td>
+<td width="50%" valign="top"><img src="assets/store/light/28-favorites.png" alt="Favorites" /><br /><b>Favorites</b><br />Star a page once.</td>
 </tr>
 </table>
 
@@ -100,12 +100,12 @@ The multi-account workspace for Windows. Every account, app and website in one c
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/21-notes.png" alt="Notes" /><br /><b>Notes</b><br />Saved as you type.</td>
-<td width="50%" valign="top"><img src="assets/store/light/22-links.png" alt="Links" /><br /><b>Links</b><br />The pages you use every day.</td>
+<td width="50%" valign="top"><img src="assets/store/light/24-notes.png" alt="Notes" /><br /><b>Notes</b><br />Saved as you type.</td>
+<td width="50%" valign="top"><img src="assets/store/light/25-links.png" alt="Links" /><br /><b>Links</b><br />The pages you use every day.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/20-palette.png" alt="Search everything" /><br /><b>Search everything</b><br />Press Ctrl+K.</td>
-<td width="50%" valign="top"><img src="assets/store/light/28-settings-preferences.png" alt="Preferences" /><br /><b>Preferences</b><br />Tabs, search, startup and more.</td>
+<td width="50%" valign="top"><img src="assets/store/light/23-palette.png" alt="Search everything" /><br /><b>Search everything</b><br />Press Ctrl+K.</td>
+<td width="50%" valign="top"><img src="assets/store/light/31-settings-preferences.png" alt="Preferences" /><br /><b>Preferences</b><br />Tabs, search, startup and more.</td>
 </tr>
 </table>
 
@@ -113,7 +113,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/29-settings-app-lock.png" alt="App lock and Windows Hello" /><br /><b>App lock and Windows Hello</b><br />Lock on startup, when Windows locks, or when away.</td>
+<td width="50%" valign="top"><img src="assets/store/light/32-settings-app-lock.png" alt="App lock and Windows Hello" /><br /><b>App lock and Windows Hello</b><br />Lock on startup, when Windows locks, or when away.</td>
 <td width="50%" valign="top"><img src="assets/store/light/11-sign-in-net.png" alt="Network lock screen" /><br /><b>Network lock screen</b><br />Your apps linked to the sign-in card.</td>
 </tr>
 </table>
@@ -126,8 +126,8 @@ The multi-account workspace for Windows. Every account, app and website in one c
 <td width="50%" valign="top"><img src="assets/store/dark/14-app-store.png" alt="Dark App Store" /><br /><b>Dark App Store</b></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/dark/21-notes.png" alt="Dark notes" /><br /><b>Dark notes</b></td>
-<td width="50%" valign="top"><img src="assets/store/dark/29-settings-app-lock.png" alt="Dark app lock" /><br /><b>Dark app lock</b></td>
+<td width="50%" valign="top"><img src="assets/store/dark/24-notes.png" alt="Dark notes" /><br /><b>Dark notes</b></td>
+<td width="50%" valign="top"><img src="assets/store/dark/32-settings-app-lock.png" alt="Dark app lock" /><br /><b>Dark app lock</b></td>
 </tr>
 </table>
 
