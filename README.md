@@ -57,7 +57,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="assets/store/light/15-connect.png" alt="Connect an app" /><br /><b>Connect an app</b><br />Sign in on its own page.</td>
-<td width="50%" valign="top"><img src="assets/store/light/57-con-whatsapp.png" alt="Any app" /><br /><b>Any app</b><br />WhatsApp, GitHub, Stripe and hundreds more.</td>
+<td width="50%" valign="top"><img src="assets/store/light/55-con-whatsapp.png" alt="Any app" /><br /><b>Any app</b><br />WhatsApp, GitHub, Stripe and hundreds more.</td>
 </tr>
 </table>
 
@@ -66,11 +66,11 @@ The multi-account workspace for Windows. Every account, app and website in one c
 <table>
 <tr>
 <td width="50%" valign="top"><img src="assets/store/light/17-new-group-2.png" alt="Create a group" /><br /><b>Create a group</b><br />Name it, then add apps.</td>
-<td width="50%" valign="top"><img src="assets/store/light/34-grp-clients.png" alt="Open a group" /><br /><b>Open a group</b><br />Every app and account in one place.</td>
+<td width="50%" valign="top"><img src="assets/store/light/32-grp-clients.png" alt="Open a group" /><br /><b>Open a group</b><br />Every app and account in one place.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/41-app-gmail.png" alt="Many accounts" /><br /><b>Many accounts</b><br />Three Gmail accounts, three tabs.</td>
-<td width="50%" valign="top"><img src="assets/store/light/49-app-whatsapp.png" alt="One account" /><br /><b>One account</b><br />Stay signed in between sessions.</td>
+<td width="50%" valign="top"><img src="assets/store/light/39-app-gmail.png" alt="Many accounts" /><br /><b>Many accounts</b><br />Three Gmail accounts, three tabs.</td>
+<td width="50%" valign="top"><img src="assets/store/light/47-app-whatsapp.png" alt="One account" /><br /><b>One account</b><br />Stay signed in between sessions.</td>
 </tr>
 </table>
 
@@ -87,7 +87,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/store/light/65-browse-stripe.png" alt="Websites in tabs" /><br /><b>Websites in tabs</b><br />Open any site beside your apps.</td>
+<td width="50%" valign="top"><img src="assets/store/light/62-browse-stripe.png" alt="Websites in tabs" /><br /><b>Websites in tabs</b><br />Open any site beside your apps.</td>
 <td width="50%" valign="top"><img src="assets/store/light/23-history.png" alt="History" /><br /><b>History</b><br />By day or by group.</td>
 </tr>
 <tr>
