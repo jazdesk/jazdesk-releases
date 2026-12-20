@@ -1,6 +1,13 @@
 # Privacy
 
-- Your data (logins, passwords, notes, tabs, settings) is stored on your computer, encrypted. JazDesk has no account system and no server that holds your data.
-- JazDesk does not send your data, usage or crash reports to its authors.
-- The apps and websites you open talk to their own servers, as in any browser.
-- To check for updates, JazDesk asks GitHub for `latest.json` in this repository (at start and every few hours). It sends nothing about you beyond what any web request carries (your address and the app version). You can turn automatic updates off in Settings > App updates.
+A summary of how JazDesk handles information.
+
+- Jazmove LLC does not collect, sell or share your personal information. There are no ads, analytics or tracking.
+- Passwords, notes, bookmarks, history and settings stay on your computer in the encrypted vault. Website cookies and cache
+  are kept by the web engine and protected by Windows.
+- Some features send what they need to others: websites you open, search suggestions (your search engine), unsafe-site
+  warnings (Microsoft SmartScreen), the web engine (Microsoft WebView2), update checks (GitHub) and ad-block filter lists.
+- Error reports are never sent by themselves. If you press **Send report**, the text you see is posted **publicly** as an
+  issue in this repository, through a relay on Cloudflare. Read it first.
+
+Questions: studio@jazmove.com. Jazmove LLC, 7901 4th Street North, Suite 300, St. Petersburg, FL 33702, United States.

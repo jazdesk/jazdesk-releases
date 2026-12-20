@@ -4,9 +4,9 @@
 
 # JazDesk
 
-### All your work. One place.
+### All your apps. One browser.
 
-The multi-account workspace for Windows. Every account, app and website in one calm window.
+The browser built for productivity, for Windows. By [Jazmove LLC](https://jazmove.com).
 
 [**Download for Windows**](https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) &nbsp;·&nbsp; [All releases](https://github.com/jazdesk/jazdesk-releases/releases) &nbsp;·&nbsp; [Changelog](CHANGELOG.md)
 
@@ -29,7 +29,7 @@ The multi-account workspace for Windows. Every account, app and website in one c
 |---|---|
 | **Many accounts** | Sign in to the same app as many times as you like. No more logging out to switch. |
 | **Groups and workspaces** | Gather apps by job. Keep work, clients and personal life apart. Idle workspaces sleep. |
-| **Private by design** | Encrypted on your PC, locked with a password or Windows Hello. Nothing is uploaded. |
+| **Private by design** | Your vault is encrypted on your PC and can be locked with a password or Windows Hello. |
 
 ## Get started
 
@@ -148,11 +148,11 @@ JazDesk updates itself. It checks when it starts and every few hours, then insta
 
 **Is it free?** Yes, you can download and use it at no cost.
 
-**Does JazDesk see my passwords or messages?** No. You sign in on each app's own page, and what you do there goes straight to that app. JazDesk has no server and no account system of its own. See [Privacy](PRIVACY.md).
+**Does Jazmove see my passwords or messages?** No. You sign in on each app's own page. There is no JazDesk account and no server that stores your data. See [Privacy](PRIVACY.md).
 
-**Where is my data?** On your computer, encrypted, protected by your JazDesk login. Nothing is uploaded.
+**Where is my data?** On your computer. Passwords, notes, history and settings are kept in the encrypted vault; website cookies and cache are kept by the web engine and protected by Windows.
 
-**What if I forget my JazDesk password?** It cannot be reset or recovered, because your data is encrypted with it. Keep it somewhere safe.
+**What if I forget my JazDesk password?** With the app lock on, it cannot be reset or recovered. Keep it safe and keep a backup.
 
 **Mac or Linux?** Not yet. JazDesk is for Windows 10 and 11 (64-bit) today.
 
@@ -178,6 +178,6 @@ This repository only holds releases. The source code is private.
 
 [Support](SUPPORT.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [License](LICENSE) · [Changelog](CHANGELOG.md)
 
-© 2026 JazDesk
+© 2026 Jazmove LLC. All rights reserved. Product names and logos shown belong to their owners; JazDesk is not affiliated with or endorsed by them.
 
 </div>
