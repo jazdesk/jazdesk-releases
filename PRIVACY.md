@@ -6,7 +6,11 @@ A summary. The full policy is in the app at `jazdesk://legal/privacy`.
 - Passwords, notes, bookmarks, history and settings stay on your computer, encrypted. Website cookies and cache
   are kept by the web engine and protected by Windows.
 - Some features send what they need to others: websites you open, search suggestions (your search engine), unsafe-site
-  warnings (Microsoft SmartScreen), the web engine (Microsoft WebView2), update checks (GitHub) and ad-block filter lists.
+  warnings (Microsoft SmartScreen), the web engine (Microsoft WebView2), update checks (GitHub), ad-block filter lists,
+  encrypted DNS lookups (Secure DNS: Quad9 by default, or Cloudflare; can be turned off), and, where included, Google Web
+  Risk (only a 4-byte piece of a hash of each site, never the address).
+- Password Checkup sends only the first 5 characters of each password's SHA-1 hash to Have I Been Pwned; passwords,
+  usernames and sites are never sent. Passwords are saved only after you click Save, and filled only on their own site.
 - Error reports are never sent by themselves. If you press **Send report**, the text you see is posted **publicly** as an
   issue in this repository, through a relay on Cloudflare. Read it first.
 
