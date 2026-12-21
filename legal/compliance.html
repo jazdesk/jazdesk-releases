@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JazDesk security and compliance</title>
+<style>body{max-width:720px;margin:48px auto;padding:0 20px;font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;color:#18181b;background:#fff}h1{font-size:28px;margin:0}h2{font-size:18px;margin:32px 0 8px}small{color:#63636b}a{color:#5b3df5}@media(prefers-color-scheme:dark){body{color:#ededf0;background:#131316}small{color:#a1a1aa}a{color:#a594ff}}</style>
+</head>
+<body>
+<h1>Security and compliance</h1>
+<small>Last updated December 21, 2026</small>
+<p>What JazDesk does to keep your data safe and to follow the rules that apply to browsers and apps in the United States. No software is completely secure; this page says plainly what is protected and what is not. It describes how JazDesk works, and is not a promise that any law or standard is met in your situation.</p>
+<h2>Encryption</h2>
+<p>Your saved data (passwords, notes, the brand and last 4 digits of cards, servers, history and settings) is encrypted on your computer with AES-256-GCM, each record on its own. With the app lock on, its key is protected by your password through Argon2id; with it off, by your Windows account.</p>
+<p>Website cookies are encrypted by the web engine for your Windows account. Cached files, website icons and the list of site permissions are not encrypted. BitLocker or device encryption in Windows protects everything on a lost computer.</p>
+<h2>Site permissions</h2>
+<p>A website has to ask for your location, camera, microphone, screen, notifications, clipboard and files. You can allow or block each of them, and more, for every site in Site settings. With Shields on for a site, the sensitive ones are blocked without asking. Websites get no access to JazDesk itself or to your saved data.</p>
+<h2>Opt-out signal (Global Privacy Control)</h2>
+<p>You can tell every website not to sell or share your data, as California's Opt Me Out Act asks browsers to offer from January 1, 2027. The signal is sent with every request (Sec-GPC) and is readable by the page. It is off until you turn it on in Settings &gt; Privacy and data. Businesses covered by laws such as California's must treat it as a valid request to opt out; other websites may ignore it.</p>
+<h2>Web engine and unsafe sites</h2>
+<p>Pages are shown by the Microsoft Edge WebView2 Evergreen Runtime, which Windows keeps up to date with security fixes. Microsoft Defender SmartScreen warns about fake and harmful sites and downloads; you can turn it off in Settings &gt; Preferences.</p>
+<h2>Updates</h2>
+<p>Updates of JazDesk are signed, and the app refuses one whose signature does not match. The Microsoft Store version is signed and updated by Microsoft.</p>
+<h2>No selling, no tracking</h2>
+<p>Jazmove LLC collects no data from JazDesk: it has no analytics, no telemetry, no ads and no account. We do not sell or share personal information, and we have not in the past 12 months. Error reports are sent only when you press Send report: you see the exact text first, private details are taken out, and it is posted publicly on GitHub without your name.</p>
+<h2>Regulated records</h2>
+<p>JazDesk has not been certified for health records (HIPAA), card payments (PCI DSS) or other regulated data. If such rules cover your work, check with your compliance officer before keeping those records in it.</p>
+<h2>Export rules</h2>
+<p>JazDesk contains encryption and is subject to United States export control and sanctions laws. It may not be exported, re-exported or used in or for places or people those laws exclude.</p>
+<h2>Laws we follow</h2>
+<p>Jazmove LLC is a Florida company that follows the United States laws that apply to a software publisher: the FTC Act (we only say what is true about the product), state privacy laws such as the California Consumer Privacy Act and its opt-out signal rules, the Children's Online Privacy Protection Act (we do not target children under 13), Microsoft Store policies, and export and sanctions rules. Where it is not yet settled that a rule applies to a desktop browser, such as app-store age-signal laws, we review it as the law develops.</p>
+<h2>Report a security problem</h2>
+<p>Found a weakness? Please tell us privately and give us a reasonable time to fix it before making it public: <a href="mailto:studio@jazmove.com">studio@jazmove.com</a>. We welcome good-faith research that avoids harming other people's data and does not interrupt services.</p>
+<h2>Imports, recordings and background use</h2>
+<p>Importing bookmarks, history and saved logins from other browsers happens only when you start it and choose what to bring in. JazDesk reads those browsers' files on your computer and sends nothing out. Logins that a browser protects so that only itself can read them are skipped.</p>
+<p>Screenshots and screen recordings stay on your computer. Start with Windows and Keep running in the background are off unless you turn them on, and can be turned off in Settings at any time.</p>
+<h2>Tools that connect to your systems</h2>
+<p>Server, SSH, FTP, API, DNS, monitoring and repository tools connect only to the addresses and services you set up, using the details you give, and only when you use them. Their keys and tokens are stored encrypted on your computer. You are responsible for having the right to connect to and test those systems.</p>
+<h2>Who makes JazDesk</h2>
+<p>Legal name: Jazmove LLC</p>
+<p>Developed by: Jazmove LLC</p>
+<p>Formed in: Florida, United States</p>
+<p>Registration no.: L26000187913</p>
+<p>Address: 7901 4th Street North, Suite 300, St. Petersburg, FL 33702, United States</p>
+<p>Phone: (727) 707-2525</p>
+<p>Support: <a href="mailto:support@jazdesk.com">support@jazdesk.com</a></p>
+<p>Privacy questions: <a href="mailto:studio@jazmove.com">studio@jazmove.com</a></p>
+<p>Security reports: <a href="mailto:studio@jazmove.com">studio@jazmove.com</a></p>
+<p>Website: <a href="https://jazmove.com">https://jazmove.com</a></p>
+<p>Copyright: © 2026 Jazmove LLC</p>
+</body>
+</html>

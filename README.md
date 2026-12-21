@@ -29,7 +29,7 @@ The browser built for productivity, for Windows. By [Jazmove LLC](https://jazmov
 |---|---|
 | **Many accounts** | Sign in to the same app as many times as you like. No more logging out to switch. |
 | **Groups and workspaces** | Gather apps by job. Keep work, clients and personal life apart. Idle workspaces sleep. |
-| **Private by design** | Your vault is encrypted on your PC and can be locked with a password or Windows Hello. |
+| **Private by design** | Your saved passwords and notes are encrypted on your PC and can be locked with a password or Windows Hello. |
 
 ## Get started
 
@@ -138,7 +138,7 @@ The browser built for productivity, for Windows. By [Jazmove LLC](https://jazmov
 3. Open the **App Store**, press **+** on an app, then **Connect** and sign in on the app's own page.
 4. Press **+** in the left bar and choose **New group** to organise your apps. Add **workspaces** from your profile on the Home page.
 
-> **Windows SmartScreen** may say the publisher is unknown because the installer is not yet signed with a paid code-signing certificate. Choose **More info, then Run anyway**. Every update is signed with JazDesk's own key and checked before it installs, and each release lists a checksum you can verify ([how](SECURITY.md)).
+`JazDesk-Setup.exe` is signed by **Jazmove LLC**. To check, right-click the file, choose **Properties** and open **Digital Signatures**. A new release can still show a Windows SmartScreen notice until it has been downloaded often enough.
 
 ## Updates
 
@@ -150,7 +150,7 @@ JazDesk updates itself. It checks when it starts and every few hours, then insta
 
 **Does Jazmove see my passwords or messages?** No. You sign in on each app's own page. There is no JazDesk account and no server that stores your data. See [Privacy](PRIVACY.md).
 
-**Where is my data?** On your computer. Passwords, notes, history and settings are kept in the encrypted vault; website cookies and cache are kept by the web engine and protected by Windows.
+**Where is my data?** On your computer. Passwords, notes, history and settings are kept encrypted; website cookies and cache are kept by the web engine and protected by Windows.
 
 **What if I forget my JazDesk password?** With the app lock on, it cannot be reset or recovered. Keep it safe and keep a backup.
 
@@ -164,11 +164,9 @@ JazDesk updates itself. It checks when it starts and every few hours, then insta
 
 | File | What it is |
 |---|---|
-| [`JazDesk-Setup.exe`](https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) | The installer, always the newest version (recommended) |
-| `JazDesk_<version>_x64-setup.exe` | The same installer for one specific version |
-| `JazDesk_<version>_x64_en-US.msi` | A Windows Installer package, for IT-managed computers |
-| `SHA256SUMS.txt` | Checksums to verify a download |
-| `*.sig`, `latest.json` | What JazDesk uses to check and install updates |
+| [`JazDesk-Setup.exe`](https://github.com/jazdesk/jazdesk-releases/releases/latest/download/JazDesk-Setup.exe) | The signed installer |
+| `SHA256SUMS.txt` | Checksum to verify the download |
+| `JazDesk-Setup.exe.sig`, `latest.json` | What JazDesk uses to check and install updates |
 
 This repository only holds releases. The source code is private.
 

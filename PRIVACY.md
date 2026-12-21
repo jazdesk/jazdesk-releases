@@ -1,9 +1,9 @@
 # Privacy
 
-A summary of how JazDesk handles information.
+A summary. The full policy is in the app at `jazdesk://legal/privacy`.
 
 - Jazmove LLC does not collect, sell or share your personal information. There are no ads, analytics or tracking.
-- Passwords, notes, bookmarks, history and settings stay on your computer in the encrypted vault. Website cookies and cache
+- Passwords, notes, bookmarks, history and settings stay on your computer, encrypted. Website cookies and cache
   are kept by the web engine and protected by Windows.
 - Some features send what they need to others: websites you open, search suggestions (your search engine), unsafe-site
   warnings (Microsoft SmartScreen), the web engine (Microsoft WebView2), update checks (GitHub) and ad-block filter lists.
