@@ -2,6 +2,21 @@
 
 What changed in each version of JazDesk for Windows. Download: [the latest version](https://github.com/jazdesk/jazdesk-releases/releases/latest).
 
+## 1.2.0
+
+- **New:** JazDesk AI as a whole page, in a tab or a window of its own, with your chats beside it. Choose it for new tabs if you like.
+- **New:** assistants work together. Write @ and a name to give one a task, or /goal to have all of them work on one.
+- **New:** use your own API key for ChatGPT, Claude or Gemini, with a monthly budget and what it costs.
+- **New:** schedules. Say "every morning at 9, check my email", or set a reminder that needs no AI.
+- **New:** the Workspace, an endless canvas for notes, plans, pictures and live websites, for you and your AI.
+- **New:** select text on any page to have it explained, translated, answered or kept as a note.
+- **New:** ask "which is best", and your AI shows the pages side by side and compares them.
+- **Added:** your AI looks through all your apps and notes at once, and can undo what it changed in your notes.
+- **Added:** AI cards in Settings show how much each assistant was used.
+- **Improved:** a backup has everything you keep in JazDesk, and moves it to another computer with a password of its own.
+- **Improved:** apps you have not used for a while rest, so JazDesk needs less memory.
+- **Fixed:** the AI panel says when a limit is reached or a key does not work, and what to do about it.
+
 ## 1.1.1
 
 - **Added:** a switch for automatic updates, in Settings under Updates and help. With it off, you are told about a new version and choose when to install it.
