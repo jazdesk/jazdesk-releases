@@ -15,7 +15,7 @@ Only the latest release receives fixes. JazDesk installs new versions when it is
 Every release lists a `SHA256SUMS.txt`. To check a file in PowerShell:
 
 ```powershell
-Get-FileHash .\JazDesk-Setup.exe -Algorithm SHA256
+Get-FileHash .\JazDesk*setup.exe -Algorithm SHA256
 ```
 
 The result must match the line for that file. Updates installed by JazDesk itself are also checked against JazDesk's signing key
