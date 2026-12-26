@@ -12,6 +12,8 @@ A summary. The full policy is in the app at `jazdesk://legal/privacy`.
 - Password Checkup sends only the first 5 characters of each password's SHA-1 hash to Have I Been Pwned; passwords,
   usernames and sites are never sent. Passwords are saved only after you click Save, and filled only on their own site.
 - The passwords saved in other browsers are never read (from version 1.1.1). You can bring them in from a CSV file you export.
+- **JazDesk AI**: what you write to an AI assistant you connected, and what it reads in JazDesk for your task, goes to the company that makes it.
+  Text you select is sent only when you pick what to do with it. Your conversations are kept encrypted on your computer.
 - Error reports are never sent by themselves. If you press **Send report**, the text you see is posted **publicly** as an
   issue in this repository, through a relay on Cloudflare. Read it first.
 
