@@ -1,13 +1,52 @@
 # Changelog
 
-Every released version, newest first. The installers are on the [releases page](https://github.com/jazdesk/jazdesk-releases/releases).
+What changed in each version of JazDesk for Windows. Download: [the latest version](https://github.com/jazdesk/jazdesk-releases/releases/latest).
+
+## 1.1.1
+
+- **Added:** a switch for automatic updates, in Settings under Updates and help. With it off, you are told about a new version and choose when to install it.
+- **Improved:** a new version is installed when you open JazDesk, with its progress on screen, and never out of sight.
+- **Improved:** JazDesk no longer opens sign-in pages in the background while you are away.
+- **Improved:** saved passwords of other browsers are never read. Bring them in with a CSV file you export yourself.
+
+## 1.1.0
+
+- **New:** sticky notes on a canvas of their own: move, resize, color, zoom, tidy up, add files, and pin them to Home.
+- **New:** a launcher in the corner or with Alt+Q finds your apps, tabs, bookmarks and history.
+- **New:** take a screenshot of any part of a page.
+- **New:** a button in the top bar plays a video in a small window over your other work.
+- **Added:** AI assistants write, change, move and delete many notes at once, and work on JazDesk's own pages too.
+- **Added:** see where an assistant is working, with a glow around the page and a bar that says what it does.
+- **Added:** several tab groups can stay open at the same time.
+- **Improved:** notes, bookmarks, history and subscriptions share one clear look, with their lists in the side panel.
+- **Improved:** a new installation starts in light mode, and dark mode is one click away.
+- **Improved:** what you allow an assistant counts at once, without asking again.
+- **Fixed:** an extension you switch off no longer does anything on websites.
+
+## 1.0.1
+
+- **New:** the app lock is a choice at the first start, and opens with a 6-digit PIN or Windows Hello.
+- **New:** paste "Continue in JazDesk" in any chat of a connected assistant, and it goes on with your AI panel.
+- **New:** a new window starts with quick links to your websites, and you can add your own.
+- **New:** the list of tabs is before the first tab: search, open tabs and what you closed lately, apps too.
+- **New:** answer yes or no to JazDesk's questions right in the assistant's chat.
+- **Improved:** assistants ask you instead of giving up, and a changed permission counts at once.
+- **Improved:** each assistant shows its own logo and works in one folded group of tabs.
+- **Improved:** tabs look and shrink as in Chrome, open and close at once, and the last page you close leaves a new tab.
+- **Improved:** a calmer look in light and dark, a lower top bar with Ask AI in it, and a sidebar that moves smoothly.
+- **Improved:** a new setup in one signed program, and JazDesk starts with Windows only if you want it to.
+- **Fixed:** AI assistants could not connect on some computers.
+- **Fixed:** on a laptop the window keeps room around it, and locking no longer ends in an error page.
 
 ## 1.0.0
 
-First public release.
+The first public release of JazDesk: all your apps, one browser.
 
-- All your apps, accounts and tools in one private, encrypted desktop workspace.
-- Groups of apps and separate workspaces; a workspace you are not in goes to sleep and uses nothing.
-- Built-in browser with tabs, split view, bookmarks, history, downloads and ad blocking.
-- Encrypted vault for passwords, notes and keys, with Windows Hello.
-- Updates install by themselves (Settings > App updates).
+- Every account, app and website you use, in one window, each signed in on its own.
+- JazDesk AI: connect Claude, ChatGPT, Gemini and other assistants, and let them work in your apps, tabs and notes. You choose what they may do, and saved passwords and cards are never shown to them.
+- App groups with their own sidebar, tabs that switch instantly, split view, workspaces and profiles.
+- A built-in password manager (AES-256 encryption) that saves and fills in passwords, addresses and cards.
+- Notes, files over FTP/SFTP, bookmarks, history and backups.
+- Several windows, private tabs, and your tabs back after a crash.
+- App lock with Windows Hello, a Security page and permissions for each website.
+- Colour themes, light and dark mode, a toolbar you can customize, and automatic updates.
