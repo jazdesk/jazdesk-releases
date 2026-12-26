@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: JazDesk version
-      description: Settings > App updates shows it.
+      description: Settings > Updates and help shows it.
       placeholder: "1.0.0"
     validations:
       required: true

@@ -11,6 +11,7 @@ A summary. The full policy is in the app at `jazdesk://legal/privacy`.
   Risk (only a 4-byte piece of a hash of each site, never the address).
 - Password Checkup sends only the first 5 characters of each password's SHA-1 hash to Have I Been Pwned; passwords,
   usernames and sites are never sent. Passwords are saved only after you click Save, and filled only on their own site.
+- The passwords saved in other browsers are never read (from version 1.1.1). You can bring them in from a CSV file you export.
 - Error reports are never sent by themselves. If you press **Send report**, the text you see is posted **publicly** as an
   issue in this repository, through a relay on Cloudflare. Read it first.
 

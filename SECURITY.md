@@ -3,12 +3,12 @@
 ## Reporting a vulnerability
 
 Please do not open a public issue for a security problem. Write to studio@jazmove.com, or use **Security > Report a vulnerability** on this repository's page
-(GitHub private reporting). Include the JazDesk version (Settings > App updates), what you did, and what happened. You will get
+(GitHub private reporting). Include the JazDesk version (Settings > Updates and help), what you did, and what happened. You will get
 an answer as soon as it has been looked at, and a fix is released as an update.
 
 ## Supported versions
 
-Only the latest release receives fixes. JazDesk updates itself, so most people are on it already.
+Only the latest release receives fixes. JazDesk installs new versions when it is opened, unless automatic updates are off.
 
 ## Checking a download
 
