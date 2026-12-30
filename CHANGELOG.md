@@ -2,6 +2,16 @@
 
 What changed in each version of JazDesk for Windows. Download: [the latest version](https://github.com/jazdesk/jazdesk-releases/releases/latest).
 
+## 1.3.0
+
+- **New:** JazDesk Design (jazdesk://design), a canvas where your AI designs websites, dashboards and apps part by part, then runs or exports them as a Next.js project.
+- **New:** several assistants work on one design at the same time, and every canvas has a chat of its own.
+- **New:** more than one account for ChatGPT, Claude and Gemini. Use the one on your computer, or connect those from your apps, and switch in Settings.
+- **New:** when an account reaches its limit you see which one it was, and go on with another, by hand or automatically.
+- **Added:** ask your AI which account it is using.
+- **Improved:** a new task gets a canvas of its own.
+- **Improved:** connecting an assistant is one press, with a shorter "How to use".
+
 ## 1.2.0
 
 - **New:** JazDesk AI as a whole page, in a tab or a window of its own, with your chats beside it. Choose it for new tabs if you like.
