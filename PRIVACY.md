@@ -14,7 +14,7 @@ A summary. The full policy is in the app at `jazdesk://legal/privacy`.
 - The passwords saved in other browsers are never read (from version 1.1.1). You can bring them in from a CSV file you export.
 - Addresses and payment cards you save for filling in websites (with the number, expiry date and, unless you turn it off, the security code) stay on your computer, encrypted.
 - **JazDesk AI** is optional. What you write to an AI assistant you connected, and what it reads in JazDesk for your task, goes to the company that makes it: through its own program, or straight from your computer when you use your own API key.
-  Text you select is sent only when you pick what to do with it. Your conversations are kept encrypted on your computer. That company's own terms and privacy policy apply to what it receives.
+  Text you select is sent only when you pick what to do with it. Your conversations are kept encrypted on your computer. That company's own terms and privacy policy apply to what it receives. Jazmove LLC is not affiliated with AI companies, apps or websites and does not control what they do.
 - When you speak instead of typing, your voice goes to Microsoft's speech service. JazDesk does not keep it.
 - Extensions come from the Chrome Web Store or Microsoft Edge Add-ons when you add them. The stores are asked for newer versions at most once a day, when you open the Extensions page.
 - Error reports are never sent by themselves. If you press **Send report**, the text you see is posted **publicly** as an
