@@ -2,6 +2,20 @@
 
 What changed in each version of JazDesk for Windows. Download: [the latest version](https://github.com/jazdesk/jazdesk-releases/releases/latest).
 
+## 1.4.0
+
+- **New:** start a canvas from a card, such as a website, an app, a poster or a plan, with a short guide to the tools you need.
+- **New:** a second window has the same sidebar, groups and apps as the first one, and new windows open at once.
+- **New:** if a profile cannot be opened, you can try again or save a copy of its files first.
+- **Added:** more shortcuts: Ctrl+Tab and Ctrl+1 to 9 for tabs, Alt+Home for Home, and F11 for full screen.
+- **Added:** rename a canvas from its card or while it is open.
+- **Added:** backups say how many notes, canvases and AI chats are in them.
+- **Improved:** the first steps, the tour and bringing your things over from another browser are clearer.
+- **Improved:** Shields is off for new users until you turn it on. If you had it on, it stays on.
+- **Improved:** a problem report is sent only after you confirm it, and you can say what you were doing.
+- **Fixed:** shortcuts work right after you come back to the window.
+- **Fixed:** uninstalling with your data removes all of it, or tells you what is left.
+
 ## 1.3.0
 
 - **New:** JazDesk Design (jazdesk://design), a canvas where your AI designs websites, dashboards and apps part by part, then runs or exports them as a Next.js project.
