@@ -2,6 +2,19 @@
 
 What changed in each version of JazDesk for Windows. Download: [the latest version](https://github.com/jazdesk/jazdesk-releases/releases/latest).
 
+## 1.5.0
+
+- **New:** add extensions straight from the Chrome Web Store and Microsoft Edge Add-ons, with their buttons, menus, shortcuts and side panels.
+- **New:** reader view shows an article without the clutter, and a reading list keeps pages for later.
+- **New:** install a website as an app, with its own window and taskbar button.
+- **New:** make JazDesk your default browser.
+- **Added:** choose which websites an extension may run on, and load or make extensions of your own.
+- **Added:** Screenshot, Screen recorder and Night light work in incognito and in every other window.
+- **Improved:** downloads and zoom work the way you know from Chrome.
+- **Improved:** an AI assistant stays with the account you choose. It moves to your next account only if you turn that on.
+- **Improved:** the terms and the privacy policy say clearly how AI assistants, extensions, saved cards and speaking work.
+- **Fixed:** JazDesk asks the extension stores for new versions once a day at most.
+
 ## 1.4.0
 
 - **New:** start a canvas from a card, such as a website, an app, a poster or a plan, with a short guide to the tools you need.
