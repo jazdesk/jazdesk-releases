@@ -2,6 +2,20 @@
 
 What changed in each version of JazDesk for Windows. Download: [the latest version](https://github.com/jazdesk/jazdesk-releases/releases/latest).
 
+## 1.6.0
+
+- **New:** AI designs websites, apps and dashboards with HeroUI, Astryx by Meta or shadcn/ui. Name one, or let the AI choose.
+- **New:** use a page right on the canvas with Live, and go back to editing it with Edit.
+- **New:** look at earlier versions of a canvas in its history.
+- **Added:** more screens for an app are placed in the same board, which grows to hold them.
+- **Added:** see a page appear while the AI is still writing it, with its cursor at the part it works on.
+- **Improved:** the first screen of a design shows much sooner, and small mistakes no longer cost finished work.
+- **Improved:** pages are laid out for phones, tablets and computers, with a menu that opens on a phone.
+- **Improved:** accounts show their profile picture or letter, in the same size everywhere.
+- **Fixed:** long messages to an AI assistant are sent.
+- **Fixed:** a section no longer takes the place of a drawing with the same name, and posters no longer have words over words.
+- **Fixed:** adding an account no longer makes JazDesk stand still for seconds.
+
 ## 1.5.0
 
 - **New:** add extensions straight from the Chrome Web Store and Microsoft Edge Add-ons, with their buttons, menus, shortcuts and side panels.
