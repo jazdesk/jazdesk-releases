@@ -1,8 +1,10 @@
 // Adds, checks and removes the templates of Jaz Design. Needs only Node.js 20 or newer. The rules it checks are in README.md.
 //   node templates/add.mjs "C:\Users\you\Downloads\Forma.jazdesign" "Twenty sign-in pages" Website
 //   node templates/add.mjs --check
-//   node templates/add.mjs --remove forma
-// More for adding: --first, --before <id>, --after <id> (where it stands; else at the end), --name "Forma", --picture card.webp
+//   node templates/add.mjs --remove Forma
+// More for adding: --first, --before Aldera, --after Aldera (where it stands; else at the end), --new (a second one of the same name), --name "Forma", --picture card.webp
+// Each has an id of its own, made here once and never changed. Its two files are called after it, and a name can be there more than once. Where one is named, its name or its id will do.
+import { randomBytes } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -45,7 +47,7 @@ function webp(b) {
 /** Everything that is wrong with one, in plain words. None: it may go in. */
 function wrongWith(t, file, card) {
   const no = [];
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(t.id) || t.id.length > 40) no.push(`The id "${t.id}" has to be small letters, numbers and single dashes.`);
+  if (!/^[0-9a-f]{16}$/.test(t.id)) no.push(`The id "${t.id}" is not one that this command made.`);
   if (!t.name || t.name.length > 24) no.push("The name is missing or longer than 24 letters.");
   if (/^canvas \d+$|\b(copy|test|qa|draft|untitled|new|plain|sample|demo)\b/i.test(t.name)) no.push(`"${t.name}" is a working name. Give it the name of the company or thing it shows, such as "Aldera".`);
   if (!t.about || t.about.length > 32 || /[.!]$/.test(t.about)) no.push('The line under the name is missing, longer than 32 letters or ends with a point. Good: "Real estate website".');
@@ -84,6 +86,13 @@ function wrongWith(t, file, card) {
 const read = () => JSON.parse(readFileSync(LIST, "utf8")).templates;
 const write = (all) => writeFileSync(LIST, `{\n  "templates": [\n${all.map((t) => `    ${JSON.stringify(t)}`).join(",\n")}\n  ]\n}\n`);
 const places = (id) => [join(here, "files", `${id}.jazdesign`), join(here, "pictures", `${id}.webp`)];
+/** One that is there, by its name or its id. */
+const named = (all, said) => {
+  const them = all.filter((t) => t.id === said || t.name.toLowerCase() === String(said ?? "").toLowerCase());
+  if (!them.length) stop(`There is no "${said ?? ""}". There are: ${all.map((t) => t.name).join(", ")}.`);
+  if (them.length > 1) stop(`There are ${them.length} called "${said}". Say which by its id: ${them.map((t) => `${t.id} (${t.about})`).join(", ")}.`);
+  return them[0];
+};
 const stop = (why) => { console.error(`\n${why}\n`); process.exit(1); };
 
 const args = process.argv.slice(2);
@@ -106,12 +115,12 @@ if (flag("--check")) {
   console.log(`All ${all.length} templates follow the rules.`);
 } else if (args[0] === "--remove") {
   const all = read();
-  if (!all.some((t) => t.id === args[1])) stop(`There is no "${args[1] ?? ""}". There are: ${all.map((t) => t.id).join(", ")}.`);
-  write(all.filter((t) => t.id !== args[1]));
-  for (const f of places(args[1])) rmSync(f, { force: true });
-  console.log(`${args[1]} is taken out. Now commit and push.`);
+  const t = named(all, args[1]);
+  write(all.filter((x) => x !== t));
+  for (const f of places(t.id)) rmSync(f, { force: true });
+  console.log(`${t.name} is taken out. Now commit and push.`);
 } else {
-  const [first, before, after, called, picture] = [flag("--first"), option("--before"), option("--after"), option("--name"), option("--picture")];
+  const [first, second, before, after, called, picture] = [flag("--first"), flag("--new"), option("--before"), option("--after"), option("--name"), option("--picture")];
   const allows = [];
   for (let a; (a = option("--allow")); ) allows.push(a);
   const [from, about, use] = args;
@@ -121,21 +130,21 @@ if (flag("--check")) {
   let inside = new Map(), name = called;
   try { inside = unzip(file); name ??= JSON.parse(inside.get("canvas.json").toString("utf8")).name; } catch { /* said below */ }
   name = String(name ?? "").trim();
-  const id = name.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const all = read();
+  // (The same name again is the same template, made anew: it keeps its id and its place.)
+  const was = second || !all.some((t) => t.name.toLowerCase() === name.toLowerCase()) ? undefined : named(all, name);
+  const id = was?.id ?? randomBytes(8).toString("hex");
   const card = picture ? readFileSync(picture) : inside.get("card.webp");
   const t = { id, name, about: about.trim(), for: USES.find((u) => u.toLowerCase() === use.toLowerCase()) ?? use, ...(allows.length ? { allows } : {}) };
   const no = wrongWith(t, file, card);
   if (no.length) stop(`"${name}" was not added:\n${no.map((x) => `  - ${x}`).join("\n")}`);
-  const all = read();
-  const was = all.findIndex((x) => x.id === id);
-  const rest = all.filter((x) => x.id !== id);
-  const beside = before ?? after;
-  if (beside && !rest.some((x) => x.id === beside)) stop(`There is no "${beside}". There are: ${rest.map((x) => x.id).join(", ")}.`);
-  const at = first ? 0 : beside ? rest.findIndex((x) => x.id === beside) + (after ? 1 : 0) : was >= 0 ? was : rest.length;
+  const rest = all.filter((x) => x !== was);
+  const beside = (before ?? after) && named(rest, before ?? after);
+  const at = first ? 0 : beside ? rest.indexOf(beside) + (after ? 1 : 0) : was ? all.indexOf(was) : rest.length;
   const [f, p] = places(id);
   for (const d of [f, p]) mkdirSync(dirname(d), { recursive: true });
   writeFileSync(f, file);
   writeFileSync(p, card);
   write(rest.toSpliced(at, 0, t));
-  console.log(`${name} is ${was >= 0 ? "replaced" : "added"}, as number ${at + 1} of ${rest.length + 1}. Now commit and push.`);
+  console.log(`${name} is ${was ? "replaced" : "added"}, as number ${at + 1} of ${rest.length + 1}. Now commit and push.`);
 }

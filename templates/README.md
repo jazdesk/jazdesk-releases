@@ -19,13 +19,14 @@ Jaz Design is opened. (From the version after 1.6.0.)
    git add templates; git commit -m "Add the Forma template"; git push
    ```
 
-To replace one, export it again under the same name and run the same line: it keeps its place.
+To replace one, export it again under the same name and run the same line: it keeps its place and its id.
 
 | I want to | Command |
 |---|---|
 | put it first | the same line with `--first` at the end |
-| put it before another one | `--before aldera` (or `--after aldera`) |
-| take one out | `node templates/add.mjs --remove forma` |
+| put it before another one | `--before Aldera` (or `--after Aldera`) |
+| take one out | `node templates/add.mjs --remove Forma` |
+| add a second one with a name that is there already | the same line with `--new` at the end |
 | check all of them | `node templates/add.mjs --check` |
 | change the order, a name or a line | edit `templates.json`, then `--check` |
 
@@ -60,7 +61,8 @@ To replace one, export it again under the same name and run the same line: it ke
 ## What is in this folder
 
 - `templates.json`: the list, in the order people see it.
-- `files/`: the canvas file of each, as Jaz Design exports it. Anyone may download one and open it with **Import a canvas file**.
+- Each template has an id of 16 letters and numbers, such as `9cf8a90fed3b8c1e`. The command makes it once and it never changes, also when the name does. Never write or change one by hand.
+- `files/`: the canvas file of each, called after its id, as Jaz Design exports it. Anyone may download one and open it with **Import a canvas file**.
 - `pictures/`: the picture on its card.
 - `add.mjs`: the command. It needs only [Node.js](https://nodejs.org) 20 or newer.
 
