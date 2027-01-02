@@ -1,0 +1,26 @@
+{
+  "templates": [
+    {"id": "halden-voss", "name": "Halden Voss", "about": "Architecture website", "for": "Website"},
+    {"id": "aldera", "name": "Aldera", "about": "Real estate website", "for": "Website"},
+    {"id": "stonecrop", "name": "Stonecrop", "about": "Outdoor shop with five pages", "for": "Website", "allows": ["PayPal"]},
+    {"id": "forma", "name": "Forma", "about": "Twenty sign-in pages", "for": "Website"},
+    {"id": "volta", "name": "Volta", "about": "Fashion online shop", "for": "Website"},
+    {"id": "fumo", "name": "Fumo", "about": "Restaurant website", "for": "Website"},
+    {"id": "onda", "name": "Onda", "about": "Banking app for iPhone", "for": "App"},
+    {"id": "tarn", "name": "Tarn", "about": "Travel app for iPhone", "for": "App"},
+    {"id": "nook", "name": "Nook", "about": "Smart home app for iPhone", "for": "App"},
+    {"id": "kontor", "name": "Kontor", "about": "Sales dashboard", "for": "Dashboard"},
+    {"id": "ember", "name": "Ember", "about": "Finance dashboard", "for": "Dashboard"},
+    {"id": "simmer", "name": "Simmer", "about": "Cooking app for iPhone", "for": "App"},
+    {"id": "shiftly", "name": "Shiftly", "about": "Software website", "for": "Website"},
+    {"id": "palma", "name": "Palma", "about": "Logo and brand sheet", "for": "Poster"},
+    {"id": "pace", "name": "Pace", "about": "Fitness app for iPhone", "for": "App"},
+    {"id": "molar", "name": "Molar", "about": "Clinic website", "for": "Website"},
+    {"id": "pebble", "name": "Pebble", "about": "Icon set", "for": "Poster"},
+    {"id": "low-tide", "name": "Low Tide", "about": "Concert poster", "for": "Poster"},
+    {"id": "launch-plan", "name": "Launch plan", "about": "Board with tasks and dates", "for": "Board"},
+    {"id": "trip-plan", "name": "Trip plan", "about": "Board for a week away", "for": "Board"},
+    {"id": "brainstorm", "name": "Brainstorm", "about": "Board with sticky notes", "for": "Board"},
+    {"id": "my-month", "name": "My month", "about": "Board for habits and money", "for": "Board"}
+  ]
+}

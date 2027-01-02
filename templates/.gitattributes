@@ -1,0 +1,4 @@
+*.jazdesign binary
+*.webp binary
+*.json text eol=lf
+*.mjs text eol=lf
